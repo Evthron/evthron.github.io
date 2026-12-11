@@ -5,7 +5,7 @@
         <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='2026-07-27
 Date Although it&rsquo;s considered outdated , the support for the modern temporal class is just getting supported in browsers , so it&rsquo;s better learn it.
 month index month starts from zero , ends at eleven
-GMT Greenwich mean time (= UTC&#43;0)
+GMT Greenwich mean time (roughly equal to UTC&#43;0)
 timezone handling Z in the time stamp means Zero.
 When passing an ISO date string to date constructor:
 if there is no ending Z, treated as local time if there is an ending Z , treated as GMT time. if only the date is given , treated a GMT time midnight . &gt; new Date(&#34;2026-07-27T08:00:00&#34;) 2026-07-27T00:00:00.000Z &gt; new Date(&#34;2026-07-27T08:00:00Z&#34;) 2026-07-27T08:00:00.000Z &gt; new Date(&#34;2026-07-27&#34;) 2026-07-27T00:00:00.000Z 2026-07-27
@@ -17,11 +17,11 @@ if there is no ending Z, treated as local time if there is an ending Z , treated
         
         
         
-        <link rel="stylesheet" href="/scss/style.min.355e1c7b9c40ad6a15d124e7fc81e4103dd4dfcb5e64fa21e5b57460e06087ae.css"><meta property='og:title' content='javascript'>
+        <link rel="stylesheet" href="/scss/style.min.72452fa7e1e3a3cdee88c7eddacf10f8e6c51e0051c4f37eb81d554ce1e7ea9b.css"><meta property='og:title' content='javascript'>
 <meta property='og:description' content='2026-07-27
 Date Although it&rsquo;s considered outdated , the support for the modern temporal class is just getting supported in browsers , so it&rsquo;s better learn it.
 month index month starts from zero , ends at eleven
-GMT Greenwich mean time (= UTC&#43;0)
+GMT Greenwich mean time (roughly equal to UTC&#43;0)
 timezone handling Z in the time stamp means Zero.
 When passing an ISO date string to date constructor:
 if there is no ending Z, treated as local time if there is an ending Z , treated as GMT time. if only the date is given , treated a GMT time midnight . &gt; new Date(&#34;2026-07-27T08:00:00&#34;) 2026-07-27T00:00:00.000Z &gt; new Date(&#34;2026-07-27T08:00:00Z&#34;) 2026-07-27T08:00:00.000Z &gt; new Date(&#34;2026-07-27&#34;) 2026-07-27T00:00:00.000Z 2026-07-27
@@ -33,7 +33,7 @@ if there is no ending Z, treated as local time if there is an ending Z , treated
 <meta name="twitter:description" content="2026-07-27
 Date Although it&rsquo;s considered outdated , the support for the modern temporal class is just getting supported in browsers , so it&rsquo;s better learn it.
 month index month starts from zero , ends at eleven
-GMT Greenwich mean time (= UTC&#43;0)
+GMT Greenwich mean time (roughly equal to UTC&#43;0)
 timezone handling Z in the time stamp means Zero.
 When passing an ISO date string to date constructor:
 if there is no ending Z, treated as local time if there is an ending Z , treated as GMT time. if only the date is given , treated a GMT time midnight . &gt; new Date(&#34;2026-07-27T08:00:00&#34;) 2026-07-27T00:00:00.000Z &gt; new Date(&#34;2026-07-27T08:00:00Z&#34;) 2026-07-27T08:00:00.000Z &gt; new Date(&#34;2026-07-27&#34;) 2026-07-27T00:00:00.000Z 2026-07-27
@@ -387,7 +387,7 @@ if there is no ending Z, treated as local time if there is an ending Z , treated
 <h2 id="month-index">month index</h2>
 <p>month starts from zero , ends at eleven</p>
 <h3 id="gmt">GMT</h3>
-<p>Greenwich mean time (= UTC+0)</p>
+<p>Greenwich mean time (roughly equal to UTC+0)</p>
 <h2 id="timezone-handling">timezone handling</h2>
 <p>Z in the time stamp means Zero.<br>
 When passing an ISO date string to date constructor:</p>
@@ -439,6 +439,9 @@ array.filter( (r) =&gt; r &gt; 3 )</p>
 <p>When returning an object, you need to add an extra pair of brackets</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>.<span style="color:#a6e22e">map</span>( (<span style="color:#a6e22e">f</span>) =&gt; ({}) )
 </span></span></code></pre></div><p>In curly braces, you must explicitly return something</p>
+<p>2026-10-28</p>
+<h1 id="default-param">default param</h1>
+<p>you can set default function parameters. Only when the arguments passed in is <code>undefined</code> or omitted , default value will be used , but not when null is passed in.</p>
 <h1 id="event-listener">event listener</h1>
 <p>get the element from the event</p>
 <p>(e) =&gt; {e.target}</p>
